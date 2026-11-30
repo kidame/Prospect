@@ -1,0 +1,19 @@
+{
+  "components": [
+    "routine-controle",
+    "depot"
+  ],
+  "discoveredDate": "2026-11-30",
+  "id": "ISS-023",
+  "impact": "(1) PATTERN : le run controle du 2026-11-30 a ecrit le verdict dans la section '## Controle' de 7 fiches (6 vertes, 1 rouge, mails a idee du 2026-11-28, toutes ZONE LARGE) mais le champ Notion 'Controle' est reste VIDE sur les 7 (lu en vue 'Machine - Mails V3' le 2026-12-01 a 00:25). Effet : les 6 vertes ne sont pas deposees (BOITE.md 3 lit le champ) et la rouge n'apparait pas dans les corrections (trouvee par notion-search). Accumulation : 1 run, 7 fiches ; a surveiller.\n(2) CHANGEMENT SUGGERE : dans CONTROLE_PROMPT.md, poser le champ 'Controle' dans un appel update_properties separe de l'ecriture du corps, puis relire la vue pour verifier (meme logique qu'ISS-020). Cote run 1h : detecter 'section Controle presente + champ vide' et le signaler au recap.\n(3) PREUVE : segments carreleur x Geneve, sanitaire/plombier x Lausanne, demenageur x Lausanne, transition energetique (solaire) x Valais, carreleur x Lausanne ; verdicts lus dans le corps des pages, champ vide en vue. Zero PII.\n",
+  "location": [
+    "CONTROLE_PROMPT.md ecriture du verdict"
+  ],
+  "phase": null,
+  "relatedTickets": [],
+  "resolution": null,
+  "resolvedDate": null,
+  "severity": "high",
+  "status": "open",
+  "title": "Defaut: verdict controle ecrit dans la page mais champ Controle laisse vide"
+}
