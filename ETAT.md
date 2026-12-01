@@ -12,6 +12,15 @@
   verra en ecart).
 - A VERIFIER PAR THOMAS : la signature enregistree dans son webmail Infomaniak (reglages), que ce
   depot ne peut pas modifier.
+- BROUILLONS REFAITS : les 17 brouillons de prospection en attente dans la boite ont ete recrees a
+  l'identique avec le bon numero (nouveaux uuid ; les uuid notes dans les fiches sont perimes, la
+  routine retrouve deja les brouillons par adresse). Deux brouillons personnels de Thomas, sans
+  destinataire, n'ont pas ete touches.
+- OFFRE 3D WEB DANS LA BASE CONTACTS (decision de Thomas) : deux fiches creees a la main, Segment
+  "offre 3D web x Suisse romande", Source "Autre". Leur mail 1 est ecrit en chat et valide par
+  Thomas, hors grille V3 : Controle pose au vert a la main, ne pas le recontroler ni le reecrire.
+  La fiche qui a une adresse suit le cycle normal (envoi detecte dans la boite, relance a J+7 a
+  partir de l'idee de reserve du bloc Portrait et idees). La fiche sans adresse est suivie a la main.
 
 ## Session precedente (2026-11-27, chat Claude, depuis le VPS Kumo)
 
