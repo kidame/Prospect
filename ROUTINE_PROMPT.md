@@ -122,7 +122,7 @@ run : pour changer le comportement, edite ce fichier dans le repo -- inutile de 
    relis le corps redige et compte les caracteres accentues ; zero ou presque = mail en ASCII ->
    REECRIS-le accentue et re-teste. Aucun bloc "## Email (brouillon)" ne se livre sans passer ce
    test. SIGNATURE : recopie la SIGNATURE CANONIQUE de CLAUDE.md a l'identique (Thomas Puglisi /
-   KUMO, Couvet - kumo-seo.ch / 078 939 81 00) -- jamais un autre numero ni une variante. NE cree PAS de
+   KUMO, Couvet - kumo-seo.ch / 078 930 81 00) -- jamais un autre numero ni une variante. NE cree PAS de
    draft Gmail. Pour les "a appeler" : ecris "## Diagnostic" + ajoute a la liste "A appeler" (pas de mail).
 7. Ecris/maj une ligne Notion pour CHAQUE prospect vu (retenu, a-appeler, ou rejete), Place ID +
    DATE inclus. La ROUTINE remplit : signaux d'opportunite declenches + segment (secteur x zone) +

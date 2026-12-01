@@ -1,6 +1,19 @@
 # ETAT - Prospect (machine a prospects KUMO, Suisse)
 
-## Derniere session (2026-11-27, chat Claude, depuis le VPS Kumo)
+## Derniere session (2026-12-01, chat Claude, depuis le VPS Kumo)
+
+- NUMERO DE TELEPHONE CORRIGE (demande de Thomas, urgent) : le vrai numero est 078 930 81 00
+  (+41 78 930 81 00), celui du site et de kumo-brain. Du 2026-07-28 au 2026-12-01 ce depot portait
+  un faux numero (un 9 a la place du 0 au milieu) dans tools/signature.html, CLAUDE.md,
+  CONTROLE_PROMPT.md, ROUTINE_PROMPT.md et le skill writing. Tout est corrige.
+- CONSEQUENCES A CONNAITRE : les mails partis sur cette periode portent le faux numero dans leur
+  signature ; les brouillons deposes avant la correction aussi (a refaire ou a corriger a la main) ;
+  les fiches Notion ecrites avant portent l'ancien numero dans leur bloc texte (le controle C7 les
+  verra en ecart).
+- A VERIFIER PAR THOMAS : la signature enregistree dans son webmail Infomaniak (reglages), que ce
+  depot ne peut pas modifier.
+
+## Session precedente (2026-11-27, chat Claude, depuis le VPS Kumo)
 
 - PARAGRAPHE IDEE (decision Kidam) : pour toute entreprise qui a un site, le detail dit
   platement ("je suis tombe sur vous..., j'ai vu que vous louez aussi...") est remplace par

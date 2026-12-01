@@ -260,7 +260,7 @@ Si vous avez envie d'en parler, répondez simplement à ce mail, j'en discuterai
 Belle journée,
 Thomas Puglisi
 KUMO, Couvet - kumo-seo.ch
-078 939 81 00
+078 930 81 00
 
 ## Red flags — STOP et réécris
 - Un chiffre, une position, un concurrent, une remarque sur leur visibilité.

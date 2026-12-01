@@ -368,7 +368,7 @@ CORPS DE LA FICHE (contenu de la page Notion, PAS une colonne) -> c'est la que v
 - "## Email (brouillon)" (canal EMAIL seulement) : le mail COMPLET, pret a copier-coller.
   SOURCE UNIQUE du mail. Format : 1re ligne "Objet : ...", puis le corps (120-145 mots, francais
   romand, skill .claude/skills/writing/), puis la signature (Thomas Puglisi / KUMO, Couvet -
-  kumo-seo.ch / 078 939 81 00).
+  kumo-seo.ch / 078 930 81 00).
   ADRESSE CONFIRMEE (regle du 2026-11-18) : une adresse publiee par l'entreprise elle-meme (son
   site, sa fiche local.ch, sa fiche Google, un annuaire professionnel) est confirmee, meme si
   c'est une adresse personnelle (gmail, hotmail, bluewin) : note la source dans les Notes, pas
@@ -548,9 +548,11 @@ brouillon, le connecteur la retire et met a sa place la signature complete de Th
 decision Kidam du 2026-11-18) :
   Thomas Puglisi
   KUMO, Couvet - kumo-seo.ch
-  078 939 81 00
-Le numero est 078 939 81 00 (+41 78 939 81 00), AUCUN autre (erreur reelle : un mail parti
-avec "078 930 81 00"). Toute variation de nom, domaine ou numero dans une signature = defaut
+  078 930 81 00
+Le numero est 078 930 81 00 (+41 78 930 81 00), AUCUN autre. ERREUR REELLE corrigee le 2026-12-01 sur demande
+de Thomas : du 2026-07-28 au 2026-12-01 ce depot et tools/signature.html portaient le FAUX numero
+"078 939 81 00" (la signature d'origine avait une coquille). Le vrai numero est celui du site
+kumo-seo.ch et de kumo-brain. Toute variation de nom, domaine ou numero dans une signature = defaut
 a corriger avant envoi.
 
 ACCENTS OBLIGATOIRES dans l'email :

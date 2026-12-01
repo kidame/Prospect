@@ -191,8 +191,8 @@ C6 -- ADRESSE ET HYGIENE.
 - "Probleme principal" ne contient pas de note de canal ("EMAIL", "A APPELER") -> sinon ORANGE.
 
 C7 -- SIGNATURE CANONIQUE. La signature doit etre EXACTEMENT celle de CLAUDE.md :
-"Thomas Puglisi / KUMO, Couvet - kumo-seo.ch / 078 939 81 00". Verifie le NUMERO chiffre par
-chiffre : 078 939 81 00, aucun autre. Nom, domaine ou numero qui devie -> ORANGE avec la
+"Thomas Puglisi / KUMO, Couvet - kumo-seo.ch / 078 930 81 00". Verifie le NUMERO chiffre par
+chiffre : 078 930 81 00, aucun autre. Nom, domaine ou numero qui devie -> ORANGE avec la
 valeur fautive et la valeur attendue.
 
 ### Le verdict (champ "Controle")
@@ -221,7 +221,7 @@ Format court et factuel, par exemple :
     site) : mettre la porte A.
   - C5 Formules, accents, objet : OK.
   - C6 Adresse : OK (gmail publiee sur la fiche local.ch, notee).
-  - C7 Signature : OK (078 939 81 00).
+  - C7 Signature : OK (078 930 81 00).
   A corriger : remplacer la porte B par la porte A.
 
 La derniere ligne "A corriger : ..." dit en une phrase ce que la recherche doit changer.
