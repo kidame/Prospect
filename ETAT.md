@@ -16,11 +16,13 @@
   l'identique avec le bon numero (nouveaux uuid ; les uuid notes dans les fiches sont perimes, la
   routine retrouve deja les brouillons par adresse). Deux brouillons personnels de Thomas, sans
   destinataire, n'ont pas ete touches.
-- OFFRE 3D WEB DANS LA BASE CONTACTS (decision de Thomas) : deux fiches creees a la main, Segment
+- OFFRE 3D WEB DANS LA BASE CONTACTS (decision de Thomas) : fiches creees a la main au fil de la
+  prospection (4 au 2026-12-01 : L'Epee 1839, SwissKubik, Elite, Swiza), Segment
   "offre 3D web x Suisse romande", Source "Autre". Leur mail 1 est ecrit en chat et valide par
   Thomas, hors grille V3 : Controle pose au vert a la main, ne pas le recontroler ni le reecrire.
-  La fiche qui a une adresse suit le cycle normal (envoi detecte dans la boite, relance a J+7 a
-  partir de l'idee de reserve du bloc Portrait et idees). La fiche sans adresse est suivie a la main.
+  Les fiches qui ont une adresse (SwissKubik, Swiza) suivent le cycle normal (envoi detecte dans la boite, relance a J+7 a
+  partir de l'idee de reserve du bloc Portrait et idees). Les fiches sans adresse
+  (L'Epee 1839, Elite) sont suivies a la main.
 
 ## Session precedente (2026-11-27, chat Claude, depuis le VPS Kumo)
 
