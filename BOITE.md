@@ -5,7 +5,7 @@ Thomas appuie lui-meme sur "Envoyer", quand il veut : le jour meme, trois jours 
 jamais. La machine ne depend PAS de son rythme et ne lui demande aucune saisie. Chaque
 nuit, la routine relance LIT la boite thomas.puglisi@kumo-seo.ch (connecteur
 infomaniak-mail), constate ce qui est parti et ce qui est revenu, met Notion a jour, et
-garde au plus 10 brouillons prets a envoyer dans la boite.
+depose tous les brouillons eligibles selon la section 3.
 Cette procedure s'execute en premier, juste apres l'etape 1 de RELANCE_PROMPT.md.
 Elle remplace deux anciennes regles : "les statuts d'envoi sont tenus par Thomas" et
 "plus aucun brouillon automatique" (2026-08-03).
@@ -66,11 +66,14 @@ Ne touche a AUCUN autre champ. Conserve toujours le contenu existant des Notes.
 
 > SPRINT du 2026-11-24 au 2026-12-02 inclus : si le fichier `SPRINT.md` existe a la racine du repo et que la date du run (Europe/Zurich) est dans cette periode, lis-le : ses plafonds PRIMENT sur ceux ecrits ici. Hors periode ou fichier absent : ignore ce renvoi.
 
-## 3. Deposer les brouillons (file d'attente de 10 au maximum)
-1. Compte les brouillons de prospection EN ATTENTE : ceux du dossier Brouillons dont le
-   destinataire est l'Email d'une fiche. Places libres = 10 - ce nombre. Zero place :
-   ne depose rien (Thomas n'a pas envoye, on n'empile pas).
-2. Candidats, dans cet ordre, jusqu'a remplir les places :
+## 3. Deposer tous les brouillons eligibles
+1. Decision de Thomas du 2026-12-09 : aucun plafond de depot par nuit ni de brouillons
+   en attente. Releve les adresses deja presentes dans le dossier Brouillons pour le
+   controle des doublons ci-dessous. Si la liste est paginee, lis toutes les pages.
+2. Chaque nuit, parcours les vues de travail de Contacts indiquees dans CLAUDE.md.
+   Si une vue renvoie un curseur de page suivante, poursuis la lecture. Depose tous
+   les candidats eligibles des trois categories, y compris ceux prepares auparavant.
+   Les premiers mails sont deposes meme quand il y a des relances. Ordre de traitement :
    - d'abord les RELANCES redigees a partir du 2026-11-18 (section "## Relance 1
      (brouillon)" ecrite avec la redaction V3), pas encore deposees ;
    - puis les MAILS 1 : fiche "Lead froid", Email rempli, "Draft pret" coche, Notes
@@ -82,9 +85,9 @@ Ne touche a AUCUN autre champ. Conserve toujours le contenu existant des Notes.
      dont les Notes ne contiennent ni "IDEE :" ni "MAIL SIMPLE" n'est PLUS depose, meme au
      vert : il attend sa reecriture (REPRISE.md, "Stock V3 a detail plat"). Compte ces fiches
      en attente dans le mail du matin.
-     PART ZONE LARGE (decision Kidam du 2026-11-25) : sur les places donnees aux mails 1
-     une nuit, une sur trois au moins va a une fiche "ZONE LARGE" au vert s'il y en a (la
-     plus ancienne d'abord). Le reste de l'ordre ne change pas.
+     PART ZONE LARGE (decision Kidam du 2026-11-25) : parmi les mails 1, traite au moins
+     une fiche "ZONE LARGE" au vert sur trois tant qu'il en reste, la plus ancienne
+     d'abord. Poursuis ensuite avec toutes les autres fiches eligibles.
    - puis les SECONDES CHANCES (SECONDE_CHANCE.md) : fiche "Relance préparée", Notes
      contenant "SECONDE CHANCE - REDACTION V3" (mail ecrit), "Controle" au vert, Notes sans
      "BROUILLON DEPOSE". Le texte a deposer est le bloc "## Seconde chance (brouillon)" et lui
@@ -99,8 +102,10 @@ Ne touche a AUCUN autre champ. Conserve toujours le contenu existant des Notes.
    "Objet : ..." du bloc, le corps = le texte du bloc SANS la signature (le connecteur
    l'ajoute), en texte brut accentue, un paragraphe par ligne vide.
 4. Apres chaque depot : Notes += "BROUILLON DEPOSE le AAAA-MM-JJ (uuid <uuid renvoye>)".
-   Un seul brouillon par adresse : avant de deposer, verifie dans la liste des brouillons
-   qu'aucun n'existe deja pour cette adresse (sinon ne depose pas, signale-le).
+   Un seul brouillon par adresse : avant chaque depot, verifie qu'aucun brouillon
+   n'existe deja pour cette adresse (sinon ne depose pas, signale-le). Ajoute aussitot
+   chaque adresse deposee a la liste utilisee pour ce controle. Si le resultat d'un
+   depot est incertain, relis la boite avant de reessayer.
 5. BROUILLON DISPARU : fiche marquee "BROUILLON DEPOSE", plus aucun brouillon pour cette
    adresse et aucun envoi detecte -> Thomas l'a supprime. Notes += "brouillon supprime
    par Thomas, ne pas redeposer", statut "Ancien".
@@ -110,7 +115,9 @@ Ne touche a AUCUN autre champ. Conserve toujours le contenu existant des Notes.
 A hello.puglisi@gmail.com, objet "KUMO matin - AAAA-MM-JJ" (prefixe "BLOQUE" si un
 connecteur manque, "REPONSE" si un prospect a ecrit). Court, dans cet ordre :
 1. REPONSES recues depuis hier : nom, adresse, sens de la reponse, la phrase cle.
-2. DANS TA BOITE, PRETS A ENVOYER : N brouillons (nom + objet), dont N deposes cette nuit.
+2. DANS TA BOITE, PRETS A ENVOYER : N brouillons de prospection (nom + objet).
+   Pour les depots de cette nuit, donne les nombres de premiers mails, de relances et
+   de secondes chances. Si le depot a ete interrompu, indique ce qui reste et pourquoi.
 3. ENVOIS constates depuis hier : N (noms).
 4. Relances redigees cette nuit.
 5. A REVOIR : controles orange ou rouge, emails a confirmer, doublons, vieux brouillons.

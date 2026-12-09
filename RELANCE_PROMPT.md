@@ -40,8 +40,8 @@ quatre choses, dans cet ordre :
 1. LIRE LA BOITE de Thomas et mettre Notion a jour (envois, reponses, retours) -- BOITE.md
    sections 1 et 2 ;
 2. REDIGER les relances dues (mail 1 parti depuis 7 jours ou plus, sans reponse) ;
-3. DEPOSER les brouillons dans la boite (mails 1 au vert + relances), 10 en attente au
-   maximum -- BOITE.md section 3 ;
+3. DEPOSER tous les brouillons eligibles selon BOITE.md section 3 (mails 1 au vert,
+   relances et secondes chances), quel que soit le nombre deja en attente ;
 4. ENVOYER le mail du matin "KUMO matin" -- BOITE.md section 4.
 
 Les points 1, 3 et 4 se font TOUTES LES NUITS, meme quand il n'y a aucune relance a rediger.
@@ -97,9 +97,11 @@ apportant une idee, jamais une redite ni un reproche.
      de relance ; Notes += "relance non faite : mail 1 trop ancien" (ne la resignale plus).
    - REPRISE APRES PANNE : corps contenant deja "## Relance 1" mais "Date relance 1" vide =
      livraison interrompue. Ne reecris pas la relance : reprends a l'etape 6b.
-   Traite 10 relances au plus par nuit, les plus anciennes d'abord ; le reste repart la nuit
-   suivante. AUCUNE relance due : saute les etapes 3 a 6 et CONTINUE a l'etape 6bis. Le
-   depot des brouillons, le mail du matin et la memoire se font toujours.
+   Redige 10 nouvelles relances au plus par nuit, les plus anciennes d'abord ; les autres
+   restent a rediger la nuit suivante. Cette limite de redaction ne limite pas le depot
+   des brouillons deja prets a l'etape 6bis.
+   AUCUNE relance due : saute les etapes 3 a 6 et CONTINUE a l'etape 6bis. Le depot
+   des brouillons, le mail du matin et la memoire se font toujours.
 
 3. Pour CHAQUE relance due -- lis la fiche en entier : champs (Segment, Notes, Probleme
    principal) et corps ("## Diagnostic", "## Email (brouillon)"). Le mail 1 est ta
