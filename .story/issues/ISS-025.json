@@ -5,7 +5,7 @@
   ],
   "discoveredDate": "2026-12-09",
   "id": "ISS-025",
-  "impact": "(1) PATTERN : 2 nuits de suite (run relance 2026-12-08 et 2026-12-09). Un brouillon de relance (segment carreleur x Yverdon / nord vaudois, depose le 2026-12-02) reste dans le dossier Brouillons alors que la relance est deja partie (fiche en \"Mail 2 envoye\"). Il occupe une des 10 places de la file : 1 relance de moins deposee chaque nuit (cette nuit : 3 relances V3 et 6 secondes chances au vert attendent une place).\n(2) CHANGEMENT SUGGERE : etendre BOITE.md 2e aux fiches \"Mail 2 envoye\" : si un brouillon existe encore pour l'adresse et que l'objet est identique a un envoi deja constate dans les Envoyes, le supprimer (supprimer_brouillon, uuid relu par adresse) et noter \"brouillon doublon supprime\" ; sinon le signaler seulement. Alternative : ne pas compter ces brouillons dans les places occupees.\n(3) PREUVE : boite_etat.py du 2026-12-09 : brouillon date 2026-12-02 pour l'adresse de la fiche, objet identique a un mail present dans les Envoyes ; fiche en \"Mail 2 envoye\" dans la vue \"Machine - Mails envoyes\". Zero PII.\n",
+  "impact": "(1) PATTERN : 3 nuits de suite (run relance 2026-12-08, 2026-12-09, 2026-12-10). Un brouillon de relance (segment carreleur x Yverdon / nord vaudois, depose le 2026-12-02) reste dans le dossier Brouillons alors que la relance est deja partie (fiche en \"Mail 2 envoye\"). Il occupait une des 10 places de la file.\n(2) CHANGEMENT SUGGERE : etendre BOITE.md 2e aux fiches \"Mail 2 envoye\" : si un brouillon existe encore pour l'adresse et que l'objet est identique a un envoi deja constate dans les Envoyes, le supprimer (supprimer_brouillon, uuid relu par adresse) et noter \"brouillon doublon supprime\" ; sinon le signaler seulement.\n(3) PREUVE : boite_etat.py du 2026-12-09 : brouillon date 2026-12-02 pour l'adresse de la fiche, objet identique a un mail present dans les Envoyes ; fiche en \"Mail 2 envoye\" dans la vue \"Machine - Mails envoyes\". Zero PII.\n\nVu encore le 2026-12-10 (routine relance) : brouillon toujours present (3e nuit). Le plafond de depot ayant ete leve le 2026-12-09, il ne bloque plus de place, mais le risque d'un second envoi du meme mail par Thomas demeure (il apparait dans les brouillons prets). Severite passee en medium pour ce risque de double envoi.\n",
   "location": [
     "BOITE.md section 2e"
   ],
@@ -13,7 +13,7 @@
   "relatedTickets": [],
   "resolution": null,
   "resolvedDate": null,
-  "severity": "low",
+  "severity": "medium",
   "status": "open",
   "title": "Defaut recurrent: brouillon de relance deja envoye reste dans la file de depot (statut Mail 2 envoye)"
 }
