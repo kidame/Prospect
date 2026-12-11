@@ -35,6 +35,11 @@ Si le connecteur de la boite est indisponible : n'ecris AUCUN mail cette nuit, r
 l'objet prefixe "BLOQUE" et la raison.
 
 ## Corrections apres controle (avant les 5 reecritures, 5 fiches au plus)
+
+Les fiches D sont exclues de cette file historique et de la reprise V3 a detail plat ci-dessous.
+Si PISTE_D.md est ACTIVE, corrige au plus trois fiches D en plus apres les priorites historiques,
+avec leurs propres preuves et regles ; ne retire jamais un angle Google D conforme juste pour
+appliquer C3 historique. Recontrole independant requis. Pas de MAIL SIMPLE si preuve manquante.
 Le controle ne corrige rien : un mail orange ou rouge n'est pas depose et attend. C'est toi
 qui fermes la boucle. Fiches : "Lead froid" (ou "Relance préparée" avec "SECONDE CHANCE - REDACTION V3", bloc
 "## Seconde chance (brouillon)"), Notes contenant "REDACTION V3", champ "Controle"

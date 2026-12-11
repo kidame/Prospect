@@ -60,9 +60,10 @@ croise une interessante, elle la cite dans le recap ("a voir par Thomas, 3D"), s
    mis orange ou rouge (5 au plus), puis, tant qu'il reste d'anciennes fiches a reprendre
    dans la zone, reecris-en 5.
 2bis. SECONDE CHANCE (SECONDE_CHANCE.md) : 3 fiches au plus par nuit, rang 1 d'abord.
-3. STOCK : compte les fiches "Lead froid" avec Email dont les Notes contiennent
-   "REDACTION V3" (mails prets, pas encore envoyes).
-   - stock >= 20 : PAS de recherche cette nuit (Thomas n'a pas encore envoye, on n'empile pas).
+3. STOCK : compte les fiches historiques "Lead froid" avec Email dont les Notes contiennent
+   "REDACTION V3" (mails prets, pas encore envoyes). Exclus partout les Segments qui commencent
+   par "signal commercial x " des compteurs des etapes 3, 3bis et 4.
+   - stock >= 20 : PAS de recherche A/B/C cette nuit (Thomas n'a pas encore envoye, on n'empile pas).
    - stock < 20 : fais UNE piste ci-dessous (A, B ou C en alternance d'une nuit a l'autre),
      objectif 3 a 5 retenus.
 3bis. PART ZONE LARGE (decision Kidam du 2026-11-25), chaque nuit, APRES les etapes 2 a 3 et
@@ -81,7 +82,10 @@ croise une interessante, elle la cite dans le recap ("a voir par Thomas, 3D"), s
    arrivee) qui n'a pas encore d'analyse complete, fais l'analyse 2 axes de CLAUDE.md
    (etape 4 du Process) et mets-en le resume dans le recap : Thomas repondra arme.
    C'est le SEUL moment ou cette analyse se fait.
-6. Fiches Notion, recap, memoire : comme d'habitude.
+5bis. PISTE D ADDITIONNELLE : lis `PISTE_D.md`. Si ACTIVE, ajoute la passe quotidienne apres les
+   etapes precedentes, meme si stock historique >= 20. Aucun remplacement de A/B/C ou de 3bis.
+   Si INACTIVE, ne fais aucune recherche D. Garde la mesure et les rejets D a part.
+6. Fiches Notion, recap, memoire : comme d’habitude.
 
 ## Piste A - Nouvelles entreprises (registre du commerce)
 Une entreprise qui vient de s'inscrire a besoin d'un site maintenant.
@@ -156,7 +160,7 @@ avec le NPA, et l'UID. Une seule correspondance = deja vue. Puis la regle "La bo
 foi" (adresse ou domaine deja destinataire d'un mail = aucun mail).
 
 ## Rotation
-Alterne A, B, C d'une nuit a l'autre. La piste A revient souvent : chaque entreprise n'y
+Alterne A, B, C d'une nuit a l'autre. La piste D n'entre pas dans cette rotation. La piste A revient souvent : chaque entreprise n'y
 passe qu'une fois (UID). Pour B et C, ne refais pas la meme commune avant 30 jours.
 Rang 4 (etape 3bis) : alterne B et C d'une nuit a l'autre, une seule commune de la liste par
 nuit, en variant les cantons.

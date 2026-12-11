@@ -71,7 +71,10 @@ Tu n'es PAS un redacteur. Tu ne reecris rien. Tu LIS, tu VERIFIES, tu SIGNALES.
 3. RAMASSE, en UNE requete SQL (regle "Notion : economie de requetes SQL" de CLAUDE.md), les
    fiches qui remplissent TOUT ceci : "Draft pret" coche, "Controle" vide, "Statut pipeline"
    = "Lead froid" (ou "Relance préparée" si les Notes contiennent "SECONDE CHANCE - REDACTION V3"),
-   "Notes" contenant "REDACTION V3". 30 fiches au plus par nuit.
+   "Notes" contenant "REDACTION V3". 30 fiches historiques au plus par nuit, en excluant le
+   prefixe "signal commercial x " de ce quota. Pour D applique PISTE_D.md : si ACTIVE,
+   relis jusqu'a trois D en plus, les plus anciennes d'abord, a partir de la meme vue ou lecture Notion, apres la file
+   historique et sans retarder celle-ci. Si INACTIVE aucun nouveau verdict D.
    SECONDE CHANCE (SECONDE_CHANCE.md) : le mail a controler est le bloc "## Seconde chance
    (brouillon)", pas l'ancien "## Email (brouillon)". Memes 7 controles, plus un : il ne
    mentionne pas l'ancien mail ("je vous avais ecrit") -> sinon ORANGE.
@@ -103,6 +106,11 @@ C1 -- SALUTATION.
 Tu ne proposes JAMAIS d'ajouter un nom la ou il y a "Bonjour,".
 
 C2 -- LE DETAIL A EUX (vrai et verifiable).
+- D seulement : verifie la source officielle datee, le parcours observable, le lien recherche/action,
+  le marqueur IDEE et l'adresse publiee ; si une preuve manque, est perimee ou contredite, ROUGE.
+  Aucun MAIL SIMPLE D. Ne traite pas une idee de page future comme si elle existait deja ;
+  ne donne pas vert sur la seule base du domaine. Sur D, ce paragraphe remplace les autres
+  cas C2 ci-dessous ; C1 et C3 a C7 restent applicables. Verifie toute absence affirmee.
 - Fiche AVEC site dont les Notes contiennent "IDEE :" (regle du 2026-11-27, skill writing
   "Le paragraphe idee") : le bloc "### Portrait et idees" doit exister sous le Diagnostic
   (pages lues, portrait, ecarts avec preuve, idee retenue). Absent -> ORANGE. Ouvre la page
@@ -145,6 +153,10 @@ C2 -- LE DETAIL A EUX (vrai et verifiable).
 C3 -- ZERO SEO, ZERO PRIX. Le mail ne doit contenir AUCUN chiffre (hors telephone de la
 signature), aucune position Google, aucun concurrent nomme, aucune remarque sur leur
 visibilite, aucun prix, aucun nom d'offre (Diagnostic, Mandat, Suivi). Un seul -> ROUGE.
+
+Exception C3, D uniquement : une formulation conditionnelle sur Google et une recherche
+plausible reliee a une action commerciale sont permises, cf. PISTE_D.md. Toujours ROUGE pour
+prix, chiffre, concurrent, position, manque a gagner invente ou promesse de resultat.
 
 C4 -- BLOCS FIXES ET PORTE.
 - Presentation, services et porte ouverte doivent etre IDENTIQUES au skill writing, mot pour
@@ -203,7 +215,7 @@ valeur fautive et la valeur attendue.
   mauvaise porte, variante "nouvelle Sarl", longueur, formule IA, accent, objet, alerte a
   retirer, signature). Non depose ; la recherche le corrige la nuit suivante.
 - 🔴 A trancher : salutation risquee (C1), detail faux ou introuvable, phrase "pas de site"
-  fausse (C2), chiffre, analyse SEO ou prix (C3), demande d'appel (C4), adresse sans source
+  fausse (C2), chiffre, analyse SEO interdite ou prix (C3, voir exception D), demande d'appel (C4), adresse sans source
   (C6), ou controle incomplet. Non depose ; signale a Thomas.
 
 Rappel : jamais 🟢 par omission.

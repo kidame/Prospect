@@ -48,6 +48,14 @@ Si vous avez envie d'en parler, répondez simplement à ce mail, j'en discuterai
 Jamais « nous », « notre agence », « notre équipe ». Aucun prix, aucun forfait, aucun
 délai, aucun service ajouté à la liste.
 
+## Exception étroite pour la piste D
+
+Uniquement pour un Segment commençant par `signal commercial x `, appliquer `PISTE_D.md`.
+Le paragraphe propre peut décrire une recherche Google plausible et son utilité commerciale,
+sans audit, classement supposé ou promesse. Utiliser un fait officiel vérifiable. Garder tous
+les blocs fixes, y compris la variante Zone Large le cas échéant. Aucun repli `MAIL SIMPLE`.
+Cette exception ne s'applique pas aux relances ni aux autres segments.
+
 ## Structure du mail 1
 1. `Bonjour,` (prénom seulement si dirigeant actuel confirmé, règle CLAUDE.md).
 2. **Présentation**, mot pour mot.

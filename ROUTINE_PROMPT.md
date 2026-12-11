@@ -19,8 +19,10 @@ run : pour changer le comportement, edite ce fichier dans le repo -- inutile de 
 
 0. PROGRAMME DE LA NUIT (regle du 2026-11-18). Lis `PISTES.md` a la racine du repo et suis
    sa section "Programme d'une nuit" : elle REMPLACE les etapes 2 a 7 ci-dessous pour tout
-   ce qui est recherche et qualification (zone = rayon de Thomas, trois pistes, stock,
-   qualification legere, reprise des anciennes fiches). Les etapes 2 a 7 ne servent plus
+   ce qui est recherche et qualification (zone = rayon de Thomas, trois pistes historiques, stock,
+   qualification legere, reprise des anciennes fiches). Pour la passe D supplementaire, suis
+   aussi `PISTE_D.md` et ses exceptions D uniquement, notamment pour la redaction et les fiches.
+   Si INACTIVE, aucune passe D. Les etapes 2 a 7 ne servent plus
    que de reference pour les regles de fiche Notion, de salutation et d'accents, et pour
    l'analyse complete d'une fiche "Lead chaud" (PISTES.md, point 5).
 
@@ -134,7 +136,8 @@ run : pour changer le comportement, edite ce fichier dans le repo -- inutile de 
    du run) sur une branche claude/prospects-AAAA-MM-JJ si utile.
 9. Envoie un mail recap a hello.puglisi@gmail.com, en 3 blocs : prospects RETENUS (email)
    avec offre ciblee, prospects A APPELER (bonus) avec tel + angle, et REJETES (nb + raisons).
-   Ajoute le cout estime du run et les erreurs eventuelles. Objet : "KUMO prospection - AAAA-MM-JJ".
+   Ajoute une ligne D distincte si active (ou bloquee), selon PISTE_D.md. Ne change pas la
+   rotation historique dans le handover. Ajoute le cout estime du run et les erreurs eventuelles. Objet : "KUMO prospection - AAAA-MM-JJ".
 10. MEMOIRE & CONTINUITE STORYBLOQ (fin de session -- voir la section Storybloq de CLAUDE.md). Fais,
     dans l'ordre :
     a. SNAPSHOT : `storybloq snapshot` (pour que le recap de la prochaine session diffe bien).

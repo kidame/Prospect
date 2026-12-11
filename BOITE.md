@@ -80,7 +80,12 @@ Ne touche a AUCUN autre champ. Conserve toujours le contenu existant des Notes.
      contenant "REDACTION V3", champ "Controle" au vert ("🟢 OK"), Notes ne contenant pas
      "BROUILLON DEPOSE", adresse et domaine ABSENTS des Envoyes. Les reecritures les plus
      anciennes d'abord.
-     STOCK A DETAIL PLAT (decision Kidam du 2026-11-27) : un mail 1 d'une entreprise AVEC site
+     Pour un mail 1 D (Segment commencant par « signal commercial x »), lire PISTE_D.md :
+   ACTIVE, IDEE et preuves requises, aucun MAIL SIMPLE, Controle vert et dedup global
+   obligatoires. Aucun quota de depot ; D ne compte pas dans le ratio Zone Large historique.
+   INACTIVE : pas de nouveau depot de mail 1 D, aucune suppression liee a ce choix.
+   Le constat d’un envoi reel et les relances eligibles continuent selon les regles ordinaires.
+   STOCK A DETAIL PLAT (decision Kidam du 2026-11-27) : un mail 1 d'une entreprise AVEC site
      (le mail ne contient pas la phrase "Je n'ai pas trouve de site internet a votre nom.")
      dont les Notes ne contiennent ni "IDEE :" ni "MAIL SIMPLE" n'est PLUS depose, meme au
      vert : il attend sa reecriture (REPRISE.md, "Stock V3 a detail plat"). Compte ces fiches
@@ -128,6 +133,7 @@ connecteur manque, "REPONSE" si un prospect a ecrit). Court, dans cet ordre :
 6. COMPTEURS : entreprises contactees au total ; mails en redaction V3 envoyes et
    reponses obtenues, au total ET par piste (Segment commencant par "registre", "sans site",
    "site date", ou ancienne fiche), en separant la zone habituelle et les fiches "ZONE LARGE" ;
-   stock de mails prets.
+   stock de mails prets. Isole le Segment « signal commercial x » dans les compteurs
+   D de PISTE_D.md ; ne compte pas D dans les totaux par piste historique.
 7. Erreurs.
 Ce mail remplace le recap "KUMO relances".
