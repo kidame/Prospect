@@ -1,0 +1,19 @@
+{
+  "components": [
+    "routine-1h",
+    "rotation"
+  ],
+  "discoveredDate": "2026-12-22",
+  "id": "ISS-026",
+  "impact": "(1) PATTERN : nuits du 2026-12-22 et 2026-12-23, pistes B/C en zone (Cressier/Entre-deux-Lacs, Les Ponts-de-Martel, Lignieres) : ~280 fiches Maps, 0 retenu. Les recoltes de petits villages debordent sur le Littoral / Val-de-Ruz deja couverts ; presque tout est deja en base (<120 j) ou n'a qu'un signal C. Le seul C a 2 signaux de la nuit du 23 etait deja en base (Ancien du 2026-11-11).\n(2) CHANGEMENT suggere : (a) quand 2 nuits de suite rendent 0 en zone, basculer la nuit suivante sur piste A ou sur des graines non encore tirees (ferblantier, couvreur, storiste, vitrier, ramoneur) ; (b) pre-filtrer la recolte par NPA de la commune visee avant de tester les sites ; (c) noter au handover les graines deja tirees par commune.\n(3) PREUVE : handovers run-1h des 2026-12-22 et 2026-12-23 ; Segments Notion 'site date x Les Ponts-de-Martel', 'sans site x Cressier / Cornaux / Marin-Epagnier'. Zero PII.\n",
+  "location": [
+    "PISTES.md pistes B/C + Rotation"
+  ],
+  "phase": null,
+  "relatedTickets": [],
+  "resolution": null,
+  "resolvedDate": null,
+  "severity": "medium",
+  "status": "open",
+  "title": "Amelioration: zone rangs 1-3 epuisee en pistes B/C (Maps)"
+}
