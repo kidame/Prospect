@@ -1,0 +1,20 @@
+{
+  "components": [
+    "routine-relance",
+    "seconde-chance"
+  ],
+  "discoveredDate": "2026-12-25",
+  "id": "ISS-027",
+  "impact": "(1) PATTERN : `boite_etat.py --historique` liste tous les expediteurs, reponses automatiques comprises. 2 fiches en \"Relance préparée\" (menuisier x Val-de-Travers, Place ID 0x478dc11ad90a95a1:0x761ea461cf193d14 ; fiduciaire x Yverdon, Place ID 0x478dcc071ef2ab8f:0xb214417a2b9ae46e) y figurent. Le run 1h du 2026-12-25 a ecarte la premiere et signale une reponse a verifier.\n(2) CHANGEMENT suggere : marquer les reponses automatiques dans --historique (objet \"Réponse automatique\", \"Fermeture\", ou reponse arrivee moins d'une minute apres l'envoi) et preciser dans SECONDE_CHANCE.md si elles comptent ou non comme une reponse (BOITE.md 2c dit deja : aucun changement de statut).\n(3) PREUVE (messages lus le 2026-12-25) : les seules reponses de ces deux adresses depuis mai sont arrivees 9 secondes apres l'envoi (03.08 et 28.07) et annoncent une fermeture ou un accuse de reception.\n",
+  "location": [
+    "tools/boite_etat.py",
+    "SECONDE_CHANCE.md"
+  ],
+  "phase": null,
+  "relatedTickets": [],
+  "resolution": null,
+  "resolvedDate": null,
+  "severity": "medium",
+  "status": "open",
+  "title": "Defaut: reponse automatique comptee comme reponse dans l'historique de la boite (seconde chance perdue)"
+}
