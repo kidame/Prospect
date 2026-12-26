@@ -1,0 +1,20 @@
+{
+  "components": [
+    "routine-relance",
+    "redaction"
+  ],
+  "discoveredDate": "2026-12-26",
+  "id": "ISS-028",
+  "impact": "(1) PATTERN : les relances J+7 raccrochent au mail 1 par \"la semaine derniere\" (skill writing / RELANCE_PROMPT.md etape 5). Or BOITE.md laisse Thomas envoyer quand il veut : la phrase devient fausse des que le brouillon attend le lundi suivant. Constat du 2026-12-26 : 3 relances du 18.12 (sans site x Marin-Epagnier, site date large x Martigny, sans site large x Sion), mails 1 du 11.12, blocs relus dans les fiches, formule deja perimee dans 3/3. Les relances deposees du 22 au 25.12 (mails 1 du 15 au 18.12) sont exposees au meme defaut des le 28.12 si elles ne partent pas avant.\n(2) CHANGEMENT SUGGERE : remplacer la formule relative par une formule qui ne vieillit pas (\"Je vous ai ecrit recemment pour me presenter\", ou la date du mail 1 en toutes lettres) dans RELANCE_PROMPT.md etape 5, et autoriser la routine a remplacer un brouillon de relance encore en attente dont la formule est perimee.\n(3) PREUVE : blocs \"## Relance 1 (brouillon)\" des 3 fiches et dates d'envoi lues dans la boite. Zero PII.\n",
+  "location": [
+    "RELANCE_PROMPT.md etape 5",
+    ".claude/skills/writing/SKILL.md"
+  ],
+  "phase": null,
+  "relatedTickets": [],
+  "resolution": null,
+  "resolvedDate": null,
+  "severity": "medium",
+  "status": "open",
+  "title": "Defaut recurrent: relance datee 'la semaine derniere' perimee quand le brouillon attend"
+}
